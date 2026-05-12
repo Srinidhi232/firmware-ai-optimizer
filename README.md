@@ -7,7 +7,7 @@ Validation Teams: Identifying logic flaws during code generation rather than wee
 System Architects: Power-efficient systems without sacrificing reliability.
 
 Ultimate goal
-- Time: Reduces the "manual grind" of debugging intermittent silicon hangs that only appear under specific timing conditions.
+- Time: Reduces the manual grind of debugging that only appear under specific timing conditions.
 - Engineering Velocity: Speeds up the path from RTL definition to stable firmware by providing "silicon-ready" code suggestions.
 - Capital: Prevents high-stakes, post-silicon failures. Catching a condition in a sub-agent loop is free; catching it after manufacturing is a multi-million dollar problem.
 
